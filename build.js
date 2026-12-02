@@ -414,6 +414,7 @@ ${(c.reviews || []).length ? `
 }
 
 // ---------- build ----------
+if (!only) fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 copyDir(path.join(ROOT, 'assets'), path.join(DIST, 'assets'));
 
