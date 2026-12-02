@@ -8,6 +8,7 @@ const path = require('path');
 const ROOT = __dirname;
 const DIST = path.join(ROOT, 'dist');
 const only = process.argv[2];
+const VER = Date.now().toString(36);
 
 // ---------- helpers ----------
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -98,7 +99,7 @@ ${c.demo ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=${VER}">
 <style>:root{--brand:${col.brand};--brand-l:${col.brandLight};--dark:${col.dark};--darker:${col.darker}}</style>
 <link rel="preload" as="image" href="${esc(img(c.hero[0].image, 1900))}">
 </head>
@@ -403,7 +404,7 @@ ${(c.reviews || []).length ? `
 </dialog>
 
 <script id="cfg" type="application/json">${JSON.stringify(runtime).replace(/</g, '\\u003c')}</script>
-<script src="../assets/main.js"></script>
+<script src="../assets/main.js?v=${VER}"></script>
 </body>
 </html>
 `;
