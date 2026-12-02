@@ -388,3 +388,10 @@ a.tb-item:hover{color:#fff}
   .rdv-body{padding:1.2rem 1.2rem .4rem}
   .rdv-foot{padding:.9rem 1.2rem 1.2rem}
 }
+
+/* team card without photo */
+.doc-mono{display:grid;place-items:center;background:linear-gradient(160deg,var(--dark),var(--darker));position:relative}
+.doc-mono::after{content:"";position:absolute;inset:14px;border:1px solid color-mix(in srgb,var(--brand-l) 35%,transparent);border-radius:calc(var(--r) - 10px)}
+.doc-mono span{font-family:var(--serif);font-size:4.2rem;font-weight:500;color:var(--brand-l);letter-spacing:.04em}
+.doc{transition:transform .4s var(--ease)}
+.doc:hover{transform:translateY(-6px)}

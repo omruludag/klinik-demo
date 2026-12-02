@@ -1,0 +1,118 @@
+{
+  "slug": "dent-palace",
+  "demo": true,
+
+  "name": "Dent Palace",
+  "legalName": "Özlüce Dent Palace Ağız ve Diş Sağlığı Polikliniği",
+  "tagline": "Ağız ve Diş Sağlığı Polikliniği",
+  "city": "Bursa",
+  "district": "Nilüfer",
+  "mark": "mark.png",
+
+  "colors": {
+    "brand": "#b0834f",
+    "brandLight": "#e2c191",
+    "dark": "#1d1915",
+    "darker": "#13100d"
+  },
+
+  "phone": "0546 413 13 26",
+  "whatsapp": "0546 413 13 26",
+  "instagram": "dentpalaceclinic",
+
+  "schedule": [
+    { "label": "Pzt – Cuma", "days": [1, 2, 3, 4, 5], "open": "09:00", "close": "21:30" },
+    { "label": "Cumartesi", "days": [6], "open": "09:00", "close": "19:30" },
+    { "label": "Pazar", "days": [0], "open": "10:00", "close": "19:00" }
+  ],
+
+  "branches": [
+    {
+      "name": "Özlüce Kliniği",
+      "address": "Ertuğrul Mah. Uğur Mumcu Bulvarı, Biaport Sitesi No:21E/B, Özlüce, Nilüfer / Bursa",
+      "phone": "0546 413 13 26",
+      "mapQuery": "Özlüce Dent Palace Ağız ve Diş Sağlığı Polikliniği"
+    }
+  ],
+
+  "rating": {
+    "score": "4,8",
+    "count": "188",
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%96zl%C3%BCce%20Dent%20Palace%20A%C4%9F%C4%B1z%20ve%20Di%C5%9F%20Sa%C4%9Fl%C4%B1%C4%9F%C4%B1%20Poliklini%C4%9Fi"
+  },
+
+  "hero": [
+    {
+      "eyebrow": "Bursa · Nilüfer · Özlüce",
+      "title": "Gülüşünüze",
+      "accent": "saray özeni.",
+      "text": "Uzman hekim kadromuzla ortodontiden çocuk diş hekimliğine, estetik dolgudan diş eti tedavilerine kadar ailenizin tüm ağız sağlığı ihtiyaçları tek adreste.",
+      "image": "https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2"
+    },
+    {
+      "eyebrow": "Ortodonti & Şeffaf Plak",
+      "title": "Düzgün dişler,",
+      "accent": "görünmez tedavi.",
+      "text": "Diş teli, aparey ve şeffaf plak seçenekleriyle size en uygun ortodontik tedaviyi birlikte planlıyoruz.",
+      "image": "https://images.unsplash.com/photo-1564420228450-d9a5bc8d6565"
+    },
+    {
+      "eyebrow": "Estetik Diş Hekimliği",
+      "title": "Doğal görünen,",
+      "accent": "estetik bir gülüş.",
+      "text": "Kompozit lamine ve estetik dolgularla dişlerinizin formunu ve rengini yüzünüze uyumlu hale getiriyoruz.",
+      "image": "https://images.unsplash.com/photo-1548382131-e0ebb1f0cdea"
+    }
+  ],
+
+  "about": {
+    "eyebrow": "Neden Dent Palace?",
+    "title": "Her hasta özel,",
+    "accent": "her tedavi özenli.",
+    "text": "Farklı branşlarda uzman hekimlerimiz her vakayı birlikte değerlendirir. Tedaviye başlamadan önce seçenekleri, süreci ve maliyeti açıkça konuşur, size en uygun çözümü birlikte seçeriz.",
+    "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
+    "features": [
+      { "icon": "team", "title": "Uzman Hekim Kadrosu", "text": "Farklı branşlardaki uzman diş hekimlerimizle tüm tedaviler tek çatı altında." },
+      { "icon": "heart", "title": "Çocuk Dostu", "text": "Çocukların korkmadan, oyunla tanıştığı sıcak bir ortam." },
+      { "icon": "clock", "title": "Haftanın 7 Günü", "text": "Hafta içi 21:30'a kadar, pazar günü de açığız." },
+      { "icon": "shield", "title": "Steril ve Güvenli", "text": "Tek kullanımlık setler ve sıkı sterilizasyon protokolleri." }
+    ]
+  },
+
+  "services": [
+    { "title": "Ortodonti & Şeffaf Plak", "text": "Diş teli, aparey ve görünmez şeffaf plaklarla çapraşık dişlere kişiye özel tedavi.", "image": "https://images.unsplash.com/photo-1564420228450-d9a5bc8d6565", "featured": true },
+    { "title": "Çocuk Diş Hekimliği", "text": "Süt dişi tedavileri, travmalar ve koruyucu uygulamalarla çocuğunuzun ağız sağlığı güvende.", "image": "https://images.unsplash.com/photo-1588776814546-daab30f310ce", "featured": true },
+    { "title": "Estetik Diş Hekimliği", "text": "Kompozit lamine, estetik dolgu ve gülüş tasarımıyla doğal görünümlü bir gülüş.", "image": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99", "featured": true },
+    { "title": "Diş Eti Tedavileri", "text": "Kanayan diş eti, diş eti çekilmesi ve diş eti cerrahisi ile sağlıklı bir temel.", "image": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5", "featured": true },
+    { "title": "Kanal Tedavisi" },
+    { "title": "Estetik Dolgu" },
+    { "title": "Diş Hassasiyeti Tedavisi" },
+    { "title": "Diş Taşı Temizliği" },
+    { "title": "Diş Beyazlatma" },
+    { "title": "İmplant Tedavisi" },
+    { "title": "Zirkonyum Kaplama" },
+    { "title": "Acil Diş Tedavisi" }
+  ],
+
+  "beforeAfter": [
+    { "label": "Kompozit Lamine", "text": "Kompozit laminelerle dişlerin rengi, boyu ve formu tek seansta yüzle uyumlu hale getirilir.", "image": "https://images.unsplash.com/photo-1654373535457-383a0a4d00f9" },
+    { "label": "Beyazlatma", "text": "Ofis tipi beyazlatma ile çay, kahve ve sigaranın bıraktığı renklenmeler açılır.", "image": "https://images.unsplash.com/photo-1663182234283-28941e7612da" },
+    { "label": "Estetik Dolgu", "text": "Diş renginde estetik dolgularla çürük ve kırık dişler fark edilmeden onarılır.", "image": "https://images.unsplash.com/photo-1663182245833-7dd667277043" }
+  ],
+
+  "team": [
+    { "name": "Dt. Hakan Taşkın", "title": "Diş Hekimi" },
+    { "name": "Dr. Dt. Nur Türkyıldız", "title": "Doktor Diş Hekimi" },
+    { "name": "Uzm. Dt. Sinem Buse Özvatan", "title": "Uzman Diş Hekimi" },
+    { "name": "Uzm. Dt. Hüseyin Budak", "title": "Uzman Diş Hekimi" }
+  ],
+  "reviews": [],
+
+  "faq": [
+    { "q": "Ortodontik tedavi için doğru yaş nedir?", "a": "İlk ortodontik kontrol için 7 yaş önerilir. Bu yaşta çene gelişimi yönlendirilebilir; ancak ortodontik tedavinin yaş sınırı yoktur, yetişkinlerde de başarıyla uygulanır." },
+    { "q": "Aparey ile diş teli arasındaki fark nedir?", "a": "Apareyler çoğunlukla büyüme çağındaki çocuklarda çene gelişimini yönlendirmek için kullanılır ve çıkarılabilir. Diş telleri ise dişleri tek tek doğru konuma taşır ve sabittir. Hangisinin gerekli olduğuna muayene sonrası karar veririz." },
+    { "q": "Çocuğumun süt dişi kırıldı veya düştü, ne yapmalıyım?", "a": "Sakin kalın; kırılan parçayı veya dişi süt ya da serum fizyolojik içinde saklayın ve vakit kaybetmeden bizi arayın. Travmalarda ilk saatler çok önemlidir." },
+    { "q": "Şeffaf plak tedavisi ne kadar sürer?", "a": "Vakanın zorluğuna göre genellikle 6–18 ay arasında değişir. Plaklar günde 20–22 saat takılır ve yemek yerken çıkarılır." },
+    { "q": "Pazar günü açık mısınız?", "a": "Evet. Hafta içi 09:00 – 21:30, cumartesi 09:00 – 19:30, pazar 10:00 – 19:00 saatleri arasında hizmet veriyoruz." }
+  ]
+}

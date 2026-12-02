@@ -3,7 +3,7 @@
 Tek şablondan, her klinik için ayrı demo site üretir. Bütün demolar tek bir Render sitesinde yayınlanır:
 
 ```
-https://<render-adresi>.onrender.com/uludag-dis/
+https://<render-adresi>.onrender.com/dent-palace/
 https://<render-adresi>.onrender.com/yeni-klinik/
 ```
 
@@ -11,7 +11,7 @@ Ana adres (`/`) hiçbir müşteriyi listelemez; her kliniğe yalnızca kendi lin
 
 ## Yeni klinik eklemek (5 dakika)
 
-1. `clinics/uludag-dis.json` dosyasını kopyalayın, adını değiştirin: `clinics/ornek-klinik.json`
+1. `clinics/dent-palace.json` dosyasını kopyalayın, adını değiştirin: `clinics/ornek-klinik.json`
 2. İçinde `"slug": "ornek-klinik"` yapın (link bu olur; Türkçe karakter ve boşluk kullanmayın).
 3. Bilgileri doldurun:
    - `name`, `legalName`, `tagline`, `city`, `district`

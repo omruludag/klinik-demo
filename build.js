@@ -51,6 +51,8 @@ const SVG = {
   lr: '<svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>'
 };
 
+const initials = n => n.replace(/(Uzm|Dr|Dt|Prof|Doç)\.\s*/gi, '').trim().split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toLocaleUpperCase('tr');
+
 function brandMark(c, cls) {
   return c.mark
     ? `<img class="${cls}" src="${esc(c.mark)}" alt="" width="64" height="50">`
@@ -131,6 +133,7 @@ ${c.demo ? `<div class="demo-ribbon" role="note">Bu sayfa <b>${esc(c.name)}</b> 
         <div class="drop">${navTreat}</div>
       </div>
       ${ba.length ? '<a href="#once-sonra">Önce &amp; Sonra</a>' : ''}
+      ${(c.team || []).length ? '<a href="#hekimler">Hekimler</a>' : ''}
       ${branches.length > 1 ? '<a href="#subeler">Şubeler</a>' : ''}
       <a href="#sss">SSS</a>
       <a href="#iletisim">İletişim</a>
@@ -252,7 +255,7 @@ ${(c.team || []).length ? `
 <section class="sec" id="hekimler">
   <div class="wrap">
     <div class="sec-head"><div><p class="eyebrow dark reveal"><span class="rule"></span>Hekimlerimiz</p><h2 class="reveal">Gülüşünüz<br><em>emin ellerde.</em></h2></div></div>
-    <div class="team">${c.team.map((t, i) => `<article class="doc reveal d${i % 4}"><div class="doc-img"><img src="${esc(img(t.image, 600))}" alt="${esc(t.name)}" loading="lazy"></div><h3>${esc(t.name)}</h3><p>${esc(t.title)}</p></article>`).join('')}</div>
+    <div class="team">${c.team.map((t, i) => `<article class="doc reveal d${i % 4}">${t.image ? `<div class="doc-img"><img src="${esc(img(t.image, 600))}" alt="${esc(t.name)}" loading="lazy"></div>` : `<div class="doc-img doc-mono" aria-hidden="true"><span>${esc(initials(t.name))}</span></div>`}<h3>${esc(t.name)}</h3><p>${esc(t.title)}</p></article>`).join('')}</div>
   </div>
 </section>` : ''}
 
@@ -314,7 +317,7 @@ ${(c.reviews || []).length ? `
 </section>
 
 <!-- CTA -->
-<section class="cta-band" id="iletisim">
+<section class="cta-band" id="${branches.length > 1 ? 'iletisim' : 'randevu-cta'}">
   <div class="glow"></div>
   <div class="wrap cta-in reveal">
     <div>
